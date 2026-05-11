@@ -111,3 +111,5 @@ Remove unwanted files.
 
 git clean -n	            Preview delete
 git clean -f	            Delete untracked files
+
+git status : to see file status 
